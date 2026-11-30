@@ -4,7 +4,7 @@
 
 # Category: How-to
 
-**18 pages in this category.** Other categories: [Foundations](Category-Foundations.md), [Agents](Category-Agents.md), [Models and providers](Category-Models-and-providers.md), [Security and data](Category-Security-and-data.md), [Problems & solutions](Category-Problems-solutions.md), [Other sources](Category-Other-sources.md).
+**19 pages in this category.** Other categories: [Foundations](Category-Foundations.md), [Agents](Category-Agents.md), [Models and providers](Category-Models-and-providers.md), [Security and data](Category-Security-and-data.md), [Problems & solutions](Category-Problems-solutions.md), [Other sources](Category-Other-sources.md).
 
 - [From idea to deployed AI app: a typical workflow](Idea-to-deployed-AI-app.md): One concrete path, end to end: build with an assistant, keys and secrets, deploy, logs, costs, updates.
 - [How to check a web app an AI built](Checking-an-AI-built-web-app.md): Run it in a headless browser: load each page, click the main actions, and keep the console errors, failed requests and screenshots as evidence.
@@ -24,6 +24,7 @@
 - [How to keep an AI reply running when the browser refreshes](Keeping-an-AI-reply-running-when-the-browser-refreshes.md): Make the server own the turn, buffer its events and let a reloaded page reattach — instead of tying the model call to one HTTP response.
 - [How to serve a single-page app from one container](Serving-a-single-page-app-from-one-container.md): One HTML file plus its assets in an nginx image, with no build step: hash routes need no rewrite rule, path routes need one, and the build context must not carry your secrets.
 - [How to carry a prompt through sign-in into the first chat](Carry-a-prompt-through-sign-in.md): Save the text a visitor typed before the sign-in redirect, read it back once when the app restarts, and use it as the first message: what survives the redirect, and how to keep the handoff safe.
+- [How to serve a web app and its API from one Node process](Serving-a-web-app-and-API-from-one-Node-process.md): Node's standard library can serve the page, answer JSON routes and open a SQLite database, with no framework and no npm install: the shape to copy and the limits that come with it.
 
 ---
 

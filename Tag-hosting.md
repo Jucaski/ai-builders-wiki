@@ -29,3 +29,4 @@
 - [How to run an app that keeps its own SQLite database](How-to-run-an-app-that-keeps-its-own-SQLite-database.md) (How-to)
 - [How to keep an AI reply running when the browser refreshes](Keeping-an-AI-reply-running-when-the-browser-refreshes.md) (How-to)
 - [How to serve a single-page app from one container](Serving-a-single-page-app-from-one-container.md) (How-to)
+- [How to serve a web app and its API from one Node process](Serving-a-web-app-and-API-from-one-Node-process.md) (How-to)
