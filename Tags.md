@@ -12,7 +12,7 @@ Tags describe what a page touches on, across categories. They are added as pages
 - [auth](Tag-auth.md) (6)
 - [basics](Tag-basics.md) (9)
 - [coding-agents](Tag-coding-agents.md) (5)
-- [costs](Tag-costs.md) (8)
+- [costs](Tag-costs.md) (9)
 - [data](Tag-data.md) (1)
 - [demos](Tag-demos.md) (1)
 - [hosting](Tag-hosting.md) (26)
