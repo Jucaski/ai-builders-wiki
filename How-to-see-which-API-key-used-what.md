@@ -1,14 +1,14 @@
 ---
 title: "How to see which API key used what"
 description: "Record every call against the key that made it — the key's id, the UTC day, requests, tokens and estimated cost — and total those records per key behind the same sign-in that manages the keys."
-category: How-to
+category: Security and data
 tags: [secrets, costs, analytics]
-order: 16
+order: 6
 checked: 2026-11-28
 ---
 
 <!-- NAV:START -->
-[Home](README.md) › [How-to](Category-How-to.md) · Tags: [secrets](Tag-secrets.md), [costs](Tag-costs.md), [analytics](Tag-analytics.md)
+[Home](README.md) › [Security and data](Category-Security-and-data.md) · Tags: [secrets](Tag-secrets.md), [costs](Tag-costs.md), [analytics](Tag-analytics.md)
 <!-- NAV:END -->
 
 # How to see which API key used what
