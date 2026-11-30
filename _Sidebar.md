@@ -29,7 +29,6 @@
 - [Data protection when you use AI](Data-protection.md)
 - [Data protection by vendor](Data-protection-by-vendor.md)
 - [Where an AI app's terms of service and privacy policy should live](Legal-pages-for-an-AI-app.md)
-- [Restricting an AI app to your team](Restricting-an-AI-app-to-your-team.md)
 - [How to see which API key used what](How-to-see-which-API-key-used-what.md)
 
 **[How-to](Category-How-to.md)**
@@ -54,7 +53,6 @@
 - [How to carry a prompt through sign-in into the first chat](Carry-a-prompt-through-sign-in.md)
 - [How to serve a web app and its API from one Node process](Serving-a-web-app-and-API-from-one-Node-process.md)
 - [How to geocode a place](How-to-geocode-a-place.md)
-- [How to send an image to an AI model](How-to-send-an-image-to-an-AI-model.md)
 - [How to charge for work whose cost is only known afterwards](How-to-charge-for-work-whose-cost-is-only-known-afterwards.md)
 
 **[Problems & solutions](Category-Problems-solutions.md)**

@@ -27,7 +27,7 @@ Also in the [sidebar](_Sidebar.md). Browse by [tag](Tags.md).
 - [What generative AI is, and why people build with it](Generative-AI.md): What the models do, what developers and founders use them for, where they fail, and how the bill works.
 - [Ways to use AI: chat, projects, coding agents, IDEs, APIs, SDKs](Ways-to-use-AI.md): The surfaces through which people and programs use models, and what each one is for.
 - [The cloud, for AI apps](Cloud-for-AI-apps.md): Three different jobs: hosting your app, calling a model, running a model on GPUs. And serverless vs containers vs VMs.
-- [How paid API calls work](How-paid-API-calls-work.md): A paid API names its price before the work with HTTP 402, the caller accepts under a cap, one settlement charges the ledger, and a receipt lets the app check it was paid.
+- [How paid API calls work](How-paid-API-calls-work.md): A paid API names its price before the work, the caller accepts under a cap, the ledger settles once, and a signed receipt lets the worker check it was paid.
 
 ### [Agents](Category-Agents.md)
 
@@ -48,7 +48,6 @@ Also in the [sidebar](_Sidebar.md). Browse by [tag](Tags.md).
 - [Data protection when you use AI](Data-protection.md): The five questions to ask any AI vendor, consumer vs business terms, and what to do in your own app.
 - [Data protection by vendor](Data-protection-by-vendor.md): Training defaults, opt-outs, retention, zero data retention and data location for each major AI vendor, every cell sourced.
 - [Where an AI app's terms of service and privacy policy should live](Legal-pages-for-an-AI-app.md): One canonical copy of each legal document, rendered as it is served: HTML for people and search, Markdown for agents, a last-known-good copy for outages.
-- [Restricting an AI app to your team](Restricting-an-AI-app-to-your-team.md): A sign-in page proves who someone is, not that they belong on your team. Put sign-in in front of the app, check the verified email domain (or an explicit allowlist) on the server, and give machine callers their own keys.
 - [How to see which API key used what](How-to-see-which-API-key-used-what.md): Record every call against the key that made it — the key's id, the UTC day, requests, tokens and estimated cost — and total those records per key behind the same sign-in that manages the keys.
 
 ### [How-to](Category-How-to.md)
@@ -73,7 +72,6 @@ Also in the [sidebar](_Sidebar.md). Browse by [tag](Tags.md).
 - [How to carry a prompt through sign-in into the first chat](Carry-a-prompt-through-sign-in.md): Save the text a visitor typed before the sign-in redirect, read it back once when the app restarts, and use it as the first message: what survives the redirect, and how to keep the handoff safe.
 - [How to serve a web app and its API from one Node process](Serving-a-web-app-and-API-from-one-Node-process.md): Node's standard library can serve the page, answer JSON routes and open a SQLite database, with no framework and no npm install: the shape to copy and the limits that come with it.
 - [How to geocode a place](How-to-geocode-a-place.md): Turn a place name into a map pin: identify your app, stay within one request a second, cache the coordinates, and show OpenStreetMap attribution — or self-host when the public service is not the right tool.
-- [How to send an image to an AI model](How-to-send-an-image-to-an-AI-model.md): An image travels as a content block beside the text — bytes as a base64 data URL or a link to the file — and it is billed in tokens, so a proxy that flattens that block, or counts base64 as text, breaks it.
 - [How to charge for work whose cost is only known afterwards](How-to-charge-for-work-whose-cost-is-only-known-afterwards.md): Hold the maximum a call may cost, do the work, capture the real amount and release the rest — the pattern for work priced by what it produces.
 
 ### [Problems & solutions](Category-Problems-solutions.md)
@@ -98,7 +96,7 @@ Also in the [sidebar](_Sidebar.md). Browse by [tag](Tags.md).
 
 ### Tags
 
-[agents](Tag-agents.md) · [analytics](Tag-analytics.md) · [audio](Tag-audio.md) · [auth](Tag-auth.md) · [basics](Tag-basics.md) · [coding-agents](Tag-coding-agents.md) · [costs](Tag-costs.md) · [data](Tag-data.md) · [demos](Tag-demos.md) · [hosting](Tag-hosting.md) · [maps](Tag-maps.md) · [mcp](Tag-mcp.md) · [models](Tag-models.md) · [privacy](Tag-privacy.md) · [product](Tag-product.md) · [providers](Tag-providers.md) · [secrets](Tag-secrets.md) · [security](Tag-security.md) · [skills](Tag-skills.md) · [storage](Tag-storage.md) · [vision](Tag-vision.md)
+[agents](Tag-agents.md) · [analytics](Tag-analytics.md) · [audio](Tag-audio.md) · [auth](Tag-auth.md) · [basics](Tag-basics.md) · [coding-agents](Tag-coding-agents.md) · [costs](Tag-costs.md) · [data](Tag-data.md) · [demos](Tag-demos.md) · [hosting](Tag-hosting.md) · [maps](Tag-maps.md) · [mcp](Tag-mcp.md) · [models](Tag-models.md) · [privacy](Tag-privacy.md) · [product](Tag-product.md) · [providers](Tag-providers.md) · [secrets](Tag-secrets.md) · [security](Tag-security.md) · [skills](Tag-skills.md) · [storage](Tag-storage.md)
 
 <!-- INDEX:END -->
 
