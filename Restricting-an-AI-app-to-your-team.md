@@ -8,6 +8,7 @@ checked: 2026-11-28
 ---
 
 <!-- NAV:START -->
+[Home](README.md) › [Security and data](Category-Security-and-data.md) · Tags: [auth](Tag-auth.md), [security](Tag-security.md), [hosting](Tag-hosting.md)
 <!-- NAV:END -->
 
 # Restricting an AI app to your team
@@ -80,6 +81,7 @@ Cloudish is made by Hal9, which started this wiki; other OIDC providers and host
 ## See also
 
 <!-- SEEALSO:START -->
+Glossary terms used on this page: [Agent](Glossary.md#agent), [API](Glossary.md#api), [API key](Glossary.md#api-key), [Host](Glossary.md#host), [LLM](Glossary.md#llm), [Provider](Glossary.md#provider), [Secret](Glossary.md#secret), [Token](Glossary.md#token).
 <!-- SEEALSO:END -->
 
 ## Sources

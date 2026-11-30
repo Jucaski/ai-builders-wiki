@@ -48,6 +48,7 @@ Also in the [sidebar](_Sidebar.md). Browse by [tag](Tags.md).
 - [Data protection when you use AI](Data-protection.md): The five questions to ask any AI vendor, consumer vs business terms, and what to do in your own app.
 - [Data protection by vendor](Data-protection-by-vendor.md): Training defaults, opt-outs, retention, zero data retention and data location for each major AI vendor, every cell sourced.
 - [Where an AI app's terms of service and privacy policy should live](Legal-pages-for-an-AI-app.md): One canonical copy of each legal document, rendered as it is served: HTML for people and search, Markdown for agents, a last-known-good copy for outages.
+- [Restricting an AI app to your team](Restricting-an-AI-app-to-your-team.md): A sign-in page proves who someone is, not that they belong on your team. Put sign-in in front of the app, check the verified email domain (or an explicit allowlist) on the server, and give machine callers their own keys.
 - [How to see which API key used what](How-to-see-which-API-key-used-what.md): Record every call against the key that made it — the key's id, the UTC day, requests, tokens and estimated cost — and total those records per key behind the same sign-in that manages the keys.
 
 ### [How-to](Category-How-to.md)
