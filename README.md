@@ -72,6 +72,7 @@ Also in the [sidebar](_Sidebar.md). Browse by [tag](Tags.md).
 - [How to carry a prompt through sign-in into the first chat](Carry-a-prompt-through-sign-in.md): Save the text a visitor typed before the sign-in redirect, read it back once when the app restarts, and use it as the first message: what survives the redirect, and how to keep the handoff safe.
 - [How to serve a web app and its API from one Node process](Serving-a-web-app-and-API-from-one-Node-process.md): Node's standard library can serve the page, answer JSON routes and open a SQLite database, with no framework and no npm install: the shape to copy and the limits that come with it.
 - [How to geocode a place](How-to-geocode-a-place.md): Turn a place name into a map pin: identify your app, stay within one request a second, cache the coordinates, and show OpenStreetMap attribution — or self-host when the public service is not the right tool.
+- [How to send an image to an AI model](How-to-send-an-image-to-an-AI-model.md): An image travels as a content block beside the text — bytes as a base64 data URL or a link to the file — and it is billed in tokens, so a proxy that flattens that block, or counts base64 as text, breaks it.
 - [How to charge for work whose cost is only known afterwards](How-to-charge-for-work-whose-cost-is-only-known-afterwards.md): Hold the maximum a call may cost, do the work, capture the real amount and release the rest — the pattern for work priced by what it produces.
 
 ### [Problems & solutions](Category-Problems-solutions.md)
@@ -96,7 +97,7 @@ Also in the [sidebar](_Sidebar.md). Browse by [tag](Tags.md).
 
 ### Tags
 
-[agents](Tag-agents.md) · [analytics](Tag-analytics.md) · [audio](Tag-audio.md) · [auth](Tag-auth.md) · [basics](Tag-basics.md) · [coding-agents](Tag-coding-agents.md) · [costs](Tag-costs.md) · [data](Tag-data.md) · [demos](Tag-demos.md) · [hosting](Tag-hosting.md) · [maps](Tag-maps.md) · [mcp](Tag-mcp.md) · [models](Tag-models.md) · [privacy](Tag-privacy.md) · [product](Tag-product.md) · [providers](Tag-providers.md) · [secrets](Tag-secrets.md) · [security](Tag-security.md) · [skills](Tag-skills.md) · [storage](Tag-storage.md)
+[agents](Tag-agents.md) · [analytics](Tag-analytics.md) · [audio](Tag-audio.md) · [auth](Tag-auth.md) · [basics](Tag-basics.md) · [coding-agents](Tag-coding-agents.md) · [costs](Tag-costs.md) · [data](Tag-data.md) · [demos](Tag-demos.md) · [hosting](Tag-hosting.md) · [maps](Tag-maps.md) · [mcp](Tag-mcp.md) · [models](Tag-models.md) · [privacy](Tag-privacy.md) · [product](Tag-product.md) · [providers](Tag-providers.md) · [secrets](Tag-secrets.md) · [security](Tag-security.md) · [skills](Tag-skills.md) · [storage](Tag-storage.md) · [vision](Tag-vision.md)
 
 <!-- INDEX:END -->
 
