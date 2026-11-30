@@ -51,6 +51,7 @@
 - [How to serve a single-page app from one container](Serving-a-single-page-app-from-one-container.md)
 - [How to carry a prompt through sign-in into the first chat](Carry-a-prompt-through-sign-in.md)
 - [How to serve a web app and its API from one Node process](Serving-a-web-app-and-API-from-one-Node-process.md)
+- [How to geocode a place](How-to-geocode-a-place.md)
 
 **[Problems & solutions](Category-Problems-solutions.md)**
 
