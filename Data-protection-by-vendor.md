@@ -119,7 +119,7 @@ All vendor pages were checked on 2026-10-28, except the Cohere, Groq, xAI and De
 ## See also
 
 <!-- SEEALSO:START -->
-Glossary terms used on this page: [Agent](Glossary.md#agent), [API](Glossary.md#api), [Cloud](Glossary.md#cloud), [Generative AI](Glossary.md#generative-ai), [Inference](Glossary.md#inference), [Logs](Glossary.md#logs), [Model](Glossary.md#model), [Open-weight model](Glossary.md#open-weight-model), [Prompt](Glossary.md#prompt), [Provider](Glossary.md#provider), [Zero data retention (ZDR)](Glossary.md#zero-data-retention-zdr).
+Glossary terms used on this page: [Agent](Glossary.md#agent), [API](Glossary.md#api), [Cloud](Glossary.md#cloud), [Fine-tuning](Glossary.md#fine-tuning), [Generative AI](Glossary.md#generative-ai), [Inference](Glossary.md#inference), [Logs](Glossary.md#logs), [Model](Glossary.md#model), [Open-weight model](Glossary.md#open-weight-model), [Prompt](Glossary.md#prompt), [Provider](Glossary.md#provider), [Token](Glossary.md#token), [Zero data retention (ZDR)](Glossary.md#zero-data-retention-zdr).
 <!-- SEEALSO:END -->
 
 ## Sources
