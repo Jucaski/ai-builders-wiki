@@ -29,6 +29,7 @@
 - [Data protection when you use AI](Data-protection.md)
 - [Data protection by vendor](Data-protection-by-vendor.md)
 - [Where an AI app's terms of service and privacy policy should live](Legal-pages-for-an-AI-app.md)
+- [How to see which API key used what](How-to-see-which-API-key-used-what.md)
 
 **[How-to](Category-How-to.md)**
 

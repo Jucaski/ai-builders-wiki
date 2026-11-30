@@ -7,12 +7,12 @@
 Tags describe what a page touches on, across categories. They are added as pages are written, so the list will change.
 
 - [agents](Tag-agents.md) (7)
-- [analytics](Tag-analytics.md) (1)
+- [analytics](Tag-analytics.md) (2)
 - [audio](Tag-audio.md) (4)
 - [auth](Tag-auth.md) (6)
 - [basics](Tag-basics.md) (9)
 - [coding-agents](Tag-coding-agents.md) (5)
-- [costs](Tag-costs.md) (9)
+- [costs](Tag-costs.md) (10)
 - [data](Tag-data.md) (1)
 - [demos](Tag-demos.md) (1)
 - [hosting](Tag-hosting.md) (26)
@@ -22,7 +22,7 @@ Tags describe what a page touches on, across categories. They are added as pages
 - [privacy](Tag-privacy.md) (3)
 - [product](Tag-product.md) (1)
 - [providers](Tag-providers.md) (4)
-- [secrets](Tag-secrets.md) (5)
+- [secrets](Tag-secrets.md) (6)
 - [security](Tag-security.md) (8)
 - [skills](Tag-skills.md) (1)
 - [storage](Tag-storage.md) (5)
