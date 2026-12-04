@@ -11,3 +11,5 @@
 - [Ways to use AI: chat, projects, coding agents, IDEs, APIs, SDKs](Ways-to-use-AI.md) (Foundations)
 - [How an agent finds a tool you wrote](How-an-agent-finds-a-tool.md) (Agents)
 - [Where your keys come from: attribution for AI apps](Where-your-keys-come-from.md) (How-to)
+- [What's in a Cloud](Whats-in-a-Cloud.md) (Other sources)
+- [What's in a Cloud — episode 1 transcript](Whats-in-a-Cloud-episode-1.md) (Other sources)

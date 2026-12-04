@@ -6,9 +6,9 @@
 
 Tags describe what a page touches on, across categories. They are added as pages are written, so the list will change.
 
-- [agents](Tag-agents.md) (7)
+- [agents](Tag-agents.md) (9)
 - [analytics](Tag-analytics.md) (2)
-- [audio](Tag-audio.md) (4)
+- [audio](Tag-audio.md) (6)
 - [auth](Tag-auth.md) (7)
 - [basics](Tag-basics.md) (9)
 - [coding-agents](Tag-coding-agents.md) (5)

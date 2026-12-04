@@ -76,3 +76,5 @@
 - [Cloudish podcast — episode 1 transcript](Cloudish-podcast-episode-1.md)
 - [Cloudish podcast — episode 2 transcript](Cloudish-podcast-episode-2.md)
 - [Cloudish podcast — episode 3 transcript](Cloudish-podcast-episode-3.md)
+- [What's in a Cloud](Whats-in-a-Cloud.md)
+- [What's in a Cloud — episode 1 transcript](Whats-in-a-Cloud-episode-1.md)
