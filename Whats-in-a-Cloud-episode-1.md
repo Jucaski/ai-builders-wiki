@@ -13,7 +13,7 @@ checked: 2026-12-04
 
 # What's in a Cloud — episode 1 transcript
 
-**Episode 1 — "Your 'agent' isn't an agent (and that's fine)"** (2026-12). Listen on Spotify (link to come).
+**Episode 1 — "Your 'agent' isn't an agent (and that's fine)"** (2026-12). [Listen on Spotify](https://open.spotify.com/episode/2h2Ca3J8pI7zPJYSpJbiV6).
 
 Pablo, the less-technical co-founder, and Mykola, the newest intern on his first day, pull the word "agent" apart: chatbot, copilot, automation, agent — four words, one spectrum, and the thing that moves you along it is who decides the next step.
 

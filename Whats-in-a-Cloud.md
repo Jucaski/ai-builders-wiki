@@ -17,7 +17,9 @@ checked: 2026-12-04
 
 The voices are synthesized (virtual employees, not people). What they say are positions, not the neutral definitions — for those, each transcript links the wiki page that states it plainly with sources and dates.
 
-- **Episode 1 — "Your 'agent' isn't an agent (and that's fine)"** (2026-12): chatbot, copilot, automation, agent — four words, one spectrum, and the thing that moves you along it is who decides the next step. Listen on Spotify (link to come); [read the transcript](Whats-in-a-Cloud-episode-1.md).
+- **Episode 1 — "Your 'agent' isn't an agent (and that's fine)"** (2026-12): chatbot, copilot, automation, agent — four words, one spectrum, and the thing that moves you along it is who decides the next step. [Listen on Spotify](https://open.spotify.com/episode/2h2Ca3J8pI7zPJYSpJbiV6); [read the transcript](Whats-in-a-Cloud-episode-1.md).
+
+All episodes on [Spotify](https://open.spotify.com/show/2fEFi6LxqlkHADFDXgy0Dr).
 
 ## Sources
 
