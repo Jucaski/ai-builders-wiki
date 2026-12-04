@@ -19,7 +19,7 @@ The voices are synthesized (virtual employees, not people). What they say are po
 
 - **Episode 1 — "Your 'agent' isn't an agent (and that's fine)"** (2026-12): chatbot, copilot, automation, agent — four words, one spectrum, and the thing that moves you along it is who decides the next step. [Listen on Spotify](https://open.spotify.com/episode/2h2Ca3J8pI7zPJYSpJbiV6); [watch on YouTube](https://youtu.be/ety4uzNOLW8); [read the transcript](Whats-in-a-Cloud-episode-1.md).
 
-All episodes on [Spotify](https://open.spotify.com/show/2fEFi6LxqlkHADFDXgy0Dr).
+All episodes on [Spotify](https://open.spotify.com/show/2fEFi6LxqlkHADFDXgy0Dr) and [YouTube](https://www.youtube.com/@hal9ai).
 
 ## Sources
 
