@@ -56,6 +56,7 @@
 - [How to geocode a place](How-to-geocode-a-place.md)
 - [How to send an image to an AI model](How-to-send-an-image-to-an-AI-model.md)
 - [How to charge for work whose cost is only known afterwards](How-to-charge-for-work-whose-cost-is-only-known-afterwards.md)
+- [How to measure how long a sleeping app takes to wake](How-to-measure-how-long-a-sleeping-app-takes-to-wake.md)
 
 **[Problems & solutions](Category-Problems-solutions.md)**
 

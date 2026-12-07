@@ -15,7 +15,7 @@ Tags describe what a page touches on, across categories. They are added as pages
 - [costs](Tag-costs.md) (11)
 - [data](Tag-data.md) (1)
 - [demos](Tag-demos.md) (1)
-- [hosting](Tag-hosting.md) (27)
+- [hosting](Tag-hosting.md) (28)
 - [maps](Tag-maps.md) (1)
 - [mcp](Tag-mcp.md) (2)
 - [models](Tag-models.md) (4)
