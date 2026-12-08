@@ -1,10 +1,10 @@
 ---
 title: "How to measure how long a sleeping app takes to wake"
-description: "Time one request to an app you know is asleep, on a fresh connection; subtract the same request to the awake app; repeat about 30 times and report the median and p90. What distorts the number, and how to read the result."
+description: "Time one request to an app you know is asleep, on a fresh connection; subtract the same request to the awake app; repeat about 30 times and report the median and p90. What distorts the number, how to read the result, and an example comparing two sandbox runtimes."
 category: How-to
 tags: [hosting]
 order: 19
-checked: 2026-12-04
+checked: 2026-12-07
 ---
 
 <!-- NAV:START -->
@@ -99,7 +99,32 @@ What the test showed about the method:
 - **Pulls were rare but real.** In 33 wakes on the autoscaling cluster (pilot included), one landed right after the deploy on a node without the image. That node pulled the image in 0.61 s, and the wake took 2.46 s.
 - **One long sleep:** an app on the bare-metal servers that had been asleep for 19 days still found its image on the node and answered in 1.44 s.
 
-In the test, the host's project API returned the pod's Kubernetes events. That is how each trial was labelled with its node and with whether the image was present or pulled.
+### A second test: two sandboxes on one server
+
+The bare-metal datacenter can run an app in one of two sandboxes, chosen per app. In Kubernetes, a pod picks its container runtime through a RuntimeClass, named in the pod spec's `runtimeClassName` ([Kubernetes, Runtime Class](https://kubernetes.io/docs/concepts/containers/runtime-class/), checked 2026-12-07). The two runtimes isolate an app differently:
+
+- **gVisor** is an application kernel that runs in user space: it intercepts the app's system calls itself, without virtualized hardware ([gVisor docs](https://gvisor.dev/docs/), checked 2026-12-07).
+- **Kata Containers** runs containers inside lightweight virtual machines, each with its own kernel ([Kata Containers](https://katacontainers.io/), checked 2026-12-07).
+
+On 2026-12-08 the same app was deployed twice to the same server, once per runtime, and the recipe ran on both side by side, 30 trials each:
+
+| | gVisor | Kata |
+|---|---|---|
+| Wake, median | 1.42 s | 1.86 s |
+| Wake, p90 | 1.92 s | 2.37 s |
+| Wake, slowest | 2.37 s | 2.48 s |
+| Warm request, median | 0.30 s | 0.30 s |
+| Failed wakes | 1 of 30 | 0 of 30 |
+
+What it showed:
+
+- **The steps stayed, shifted by one.** Kata's wakes fell in the same 0.5 s steps as gVisor's, one step later: 17 of Kata's 30 wakes took 1.83–2.00 s, where 17 of gVisor's took 1.34–1.47 s. A runtime that takes longer to start costs a whole readiness-check interval once it misses a check.
+- **The runtime only mattered for the wake.** Warm requests took the same 0.30 s in both.
+- **Failed wakes count.** One gVisor wake got a 503 after 8.3 s, while the next request succeeded. It stays in the results as a failure, not dropped.
+
+When you compare runtimes, keep everything else the same: same app, same server, same time window. Otherwise you can't tell the runtime's cost from the machine's.
+
+In both tests, the host's project API returned the pod's Kubernetes events. That is how each trial was labelled with its node and with whether the image was present or pulled.
 
 ## Related pages
 
@@ -116,12 +141,14 @@ Glossary terms used on this page: [API](Glossary.md#api), [Cloud](Glossary.md#cl
 
 ## Sources
 
-All checked on 2026-12-04.
+Checked on 2026-12-04 unless marked otherwise.
 
 - curl, [man page](https://curl.se/docs/manpage.html) (`-w` / `--write-out` variables)
-- Kubernetes, [Images](https://kubernetes.io/docs/concepts/containers/images/) (image pull policy); [Garbage collection](https://kubernetes.io/docs/concepts/architecture/garbage-collection/) (unused image cleanup)
+- Kubernetes, [Images](https://kubernetes.io/docs/concepts/containers/images/) (image pull policy); [Garbage collection](https://kubernetes.io/docs/concepts/architecture/garbage-collection/) (unused image cleanup); [Runtime Class](https://kubernetes.io/docs/concepts/containers/runtime-class/) (choosing a container runtime per pod), checked 2026-12-07
+- gVisor, [docs](https://gvisor.dev/docs/), checked 2026-12-07
+- Kata Containers, [home page](https://katacontainers.io/), checked 2026-12-07
 - Cloudish, [skill.md](https://cloudish.ai/skill.md?ref=cc-wiki); [OpenAPI](https://cloudish.ai/api/openapi.json?ref=cc-wiki)
-- Wake measurements: a test on 2026-11-30 using Cloudish's public API, 30 trials per datacenter plus a 3-trial pilot, from one client running both datacenters at once.
+- Wake measurements: a test on 2026-11-30 using Cloudish's public API, 30 trials per datacenter plus a 3-trial pilot, from one client running both datacenters at once; and a test on 2026-12-08, 30 trials per runtime (gVisor, Kata) on one bare-metal server, both apps at once.
 
 ---
 
